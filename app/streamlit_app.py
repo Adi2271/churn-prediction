@@ -14,6 +14,7 @@ import streamlit as st
 
 from src.config import MODELS_DIR, REPORTS_DIR, REFERENCE
 from predict_tab import render_predict_tab
+from results_tab import render_results_tab
 
 MODEL_PATH = MODELS_DIR / "best_pipeline.joblib"
 METRICS_PATH = REPORTS_DIR / "metrics.json"
@@ -53,7 +54,7 @@ with tab_predict:
     render_predict_tab(pipe, threshold, reference)
 
 with tab_results:
-    st.info("Model results coming in Step 6.")
+    render_results_tab(metrics, COMPARISON_PATH)
 
 with tab_insights:
     st.info("Insights coming in Step 7.")
