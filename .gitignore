@@ -5,3 +5,4 @@ __pycache__/
 .env
 .github/modernize/
 .vscode/
+monitoring/predictions_log.csv
