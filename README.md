@@ -44,6 +44,8 @@ pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
 
+**Live app:** https://churn-prediction-ad202.streamlit.app
+
 ## Drift monitoring
 
 Each prediction is logged to `monitoring/predictions_log.csv`. PSI is computed
